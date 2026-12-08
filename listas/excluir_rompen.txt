@@ -1,0 +1,14 @@
+# Dominios que no se deben bloquear aunque aparezcan en Exodus: login, notificaciones, mapas, GIF y enlaces
+facebook.com
+google.com
+login.microsoftonline.com
+onesignal.com
+api.giphy.com
+a.tiles.mapbox.com
+api.tiles.mapbox.com
+api.branch.io
+cdn.gigya.com
+cdn1.gigya.com
+cdn2.gigya.com
+cdn3.gigya.com
+cdns.us1.gigya.com

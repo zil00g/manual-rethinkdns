@@ -1,0 +1,8 @@
+# Material de trabajo que no se publica
+raw/
+*.rbk
+!importar/*.rbk
+*.apk
+*.db
+fuentes/
+trabajo/

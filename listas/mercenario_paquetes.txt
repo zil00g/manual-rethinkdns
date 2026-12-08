@@ -1,0 +1,37 @@
+# Nombres de paquete Android de spyware mercenario (para buscar con ADB, no para bloquear)
+# Fuente: indice mvt-project/mvt-indicators (ver FUENTES.md)
+# Licencia de los datos: MIT (indice) y CC-BY de cada autor
+# Generada: 2026-11-29 (UTC). Entradas: 32
+# Procedimiento: MANUAL.md, tema 6
+cm.google.android.apps.assistant
+com.accesibilityservice
+com.adobe.flash.dex
+com.adobe.flash.jni
+com.adobe.flash.listen.beta
+com.android.core
+com.android.cored
+com.android.corew
+com.android.framework.safety
+com.androidservices.support
+com.android.system.configs.service
+com.client.appA
+com.elysium.core
+com.fintur.support
+com.google.android.service
+com.google.bat
+com.gu.activity
+com.hihonor.core.service
+com.huaweisettingsapp.mkz
+com.hx.rootwifi
+com.li.activity
+com.linkedln.service
+com.oneplussync.bat
+com.serv.services
+com.vodaservices
+com.xdja.jxclient
+com.xdja.safekeyservice
+it.taog
+org.util.carriersvc
+remote.google.rt.googleservice
+sys.base.service
+xx.an
